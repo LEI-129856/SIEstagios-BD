@@ -1,5 +1,7 @@
 # SIEstágios — Sistema de Gestão de Estágios
 
+> **Projeto de grupo.** Este trabalho foi desenvolvido por um grupo de quatro estudantes (Grupo 38) e é aqui publicado por um dos elementos.
+
 Protótipo de um sistema de informação para a gestão de estágios curriculares, desenvolvido em grupo no âmbito da unidade curricular de **Bases de Dados** (Licenciatura em Engenharia Informática, ISCTE, 2025/26 — Parte 2 do projeto).
 
 O foco do trabalho está na **base de dados relacional** e nos mecanismos que garantem a integridade dos dados. A aplicação web em PHP é um protótipo que demonstra a interação com essa base de dados.
@@ -70,7 +72,4 @@ Todos os utilizadores e dados no ficheiro SQL são fictícios.
 
 ## Autores
 
-Trabalho de grupo (Grupo 38):
-
-- Bruno Frasco
-- 3 colegas do ISCTE
+Trabalho realizado em grupo por quatro estudantes de Engenharia Informática do ISCTE (Grupo 38). O repositório é publicado por Bruno Frasco, um dos elementos do grupo. O código resulta do trabalho conjunto de todos.
