@@ -1,0 +1,22 @@
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title> SIEstágios </title>
+    <link rel="stylesheet" href="index.css">
+  </head>
+  <body>
+    <header> SIEstágios </header>
+
+    <h2 class = "Titulo" > Bem-vindo ao SIEstágios </h2>
+
+    <div class="Utilizador"> 
+      <p>Qual é o seu cargo ?</p>
+      <select class="Search-bar" onchange="if(this.value) window.location.href=this.value;">
+        <option value="" disabled selected hidden >Selecione um cargo</option>
+        <option value="admin/admin_menu.html">Administrador</option>
+        <option value="formador/formador_menu.html">Formador</option>
+        <option value="aluno/aluno_menu.html">Aluno</option>
+      </select>
+    </div>
+  </body>
+</html>

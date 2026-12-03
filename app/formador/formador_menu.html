@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <title>Atribuir Notas</title>
+        <link rel="stylesheet" href="../index.css">
+    </head>
+    <body>
+        <header> SIEstágios </header>
+        <h2 class = "Titulo">Atribuir Notas ao Estágio</h2>
+
+        <form class = "form" method="post" action="atribuir_notas.php">
+
+            Empresa ID:
+            <input type="number" name="estabelecimento_empresa_id" required>
+            <br><br>
+
+            Estabelecimento ID:
+            <input type="number" name="estabelecimento_id" required>
+            <br><br>
+
+            Aluno ID:
+            <input type="number" name="aluno_id" required>
+            <br><br>
+
+            Nota da Empresa:
+            <input type="number" step="0.1" name="nota_empresa" required>
+            <br><br>
+
+            Nota da Escola:
+            <input type="number" step="0.1" name="nota_escola" required>
+            <br><br>
+
+            Nota da Procura de Estágio:
+            <input type="number" step="0.1" name="nota_procura" required>
+            <br><br>
+
+            Nota do Relatório:
+            <input type="number" step="0.1" name="nota_relatorio" required>
+            <br><br>
+
+            <input class = "botao Botao-Submeter" type="submit" value="Submeter Notas">
+        </form>
+        <button class="botao Botao-sair" onclick="window.location.href='../index.html'"> Sair </button>
+    </body>
+</html>

@@ -1,0 +1,12 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Ficheiros grandes e locais (ex.: vídeos de apresentação)
+*.mp4
+*.zip

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <title>Registar Novo Estágio</title>
+        <link rel="stylesheet" href="../../index.css">
+    </head>
+    <body>
+        <header> SIEstágios </header>
+        <h2 class = "Titulo">Registar Novo Estágio</h2>
+
+        <form  class = "form" method="post" action="inserir_estagio.php">
+
+            <label>Empresa ID:</label><br>
+            <input type="number" name="estab_empresa_id" required><br><br>
+
+            <label>Estabelecimento ID:</label><br>
+            <input type="number" name="estab_id" required><br><br>
+
+            <label>Aluno ID:</label><br>
+            <input type="number" name="aluno_id" required><br><br>
+
+            <label>Formador ID:</label><br>
+            <input type="number" name="formador_id" required><br><br>
+
+            <label>Data de início:</label><br>
+            <input type="date" name="data_inicio" required><br><br>
+
+            <label>Data de fim:</label><br>
+            <input type="date" name="data_fim" required><br><br>
+
+            <input class="botao Botao-Registar" type="submit" value="Registar Estágio">
+        </form>
+        <button class="botao Botao-sair" onclick="window.location.href='admin_estagios.html'"> Sair </button>
+    </body>
+</html>

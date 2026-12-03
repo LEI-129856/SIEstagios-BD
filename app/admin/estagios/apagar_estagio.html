@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <title>Apagar Estágio</title>
+        <link rel="stylesheet" href="../../index.css">
+    </head>
+    <body>
+        <header> SIEstágios </header>
+        <h2 class = "Titulo" >Apagar Estágio</h2>
+
+        <form class = "form"method="post" action="efetua_apagar_estagio.php">
+
+            <label>Aluno ID:</label><br>
+            <input type="number" name="aluno_id" required><br><br>
+
+            <label>Empresa ID:</label><br>
+            <input type="number" name="estab_empresa_id" required><br><br>
+
+            <label>Estabelecimento ID:</label><br>
+            <input type="number" name="estab_id" required><br><br>
+
+            <input class = "botao Botao-Apagar"type="submit" value="Apagar Estágio">
+        </form>
+        <button class="botao Botao-sair" onclick="window.location.href='admin_estagios.html'"> Sair </button>
+    </body>
+</html>

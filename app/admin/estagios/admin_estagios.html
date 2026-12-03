@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Gestão de Estágios</title>
+        <link rel="stylesheet" href="../../index.css">
+    </head>
+    <body>
+        <header> SIEstágios </header>
+        <h3 class = "Titulo" > Gestão de Estágios </h3>
+        <div class="Utilizador"> 
+            <p>Qual é o seu objetivo ?</p>
+            <select class="Search-bar" onchange="if(this.value) window.location.href=this.value;">
+                <option value="" disabled selected hidden >Escolha uma opção</option>
+                <option value="novo_estagio.html">Registar Novo Estágio</option>
+                <option value="editar_estagio.html">Editar Estágio</option>
+                <option value="apagar_estagio.html">Apagar Estágio</option>
+            </select>
+            <button class="botao Botao-sair" onclick="window.location.href='../admin_menu.html'"> Sair </button>
+        </div>
+    </body>
+</html>

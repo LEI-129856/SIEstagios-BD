@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <title>Adicionar Aluno</title>
+        <link rel="stylesheet" href="../../index.css">
+    </head>
+    <body>
+        <header> SIEstágios </header>
+        <h2 class = "Titulo">Adicionar Novo Aluno</h2>
+
+        <form  class = "form" method="post" action="inserir_aluno.php">
+
+            Utilizador ID: <input type="number" name="utilizador_id" required><br><br>
+
+            Login: <input type="text" name="login" required><br><br>
+
+            Password: <input type="password" name="password" required><br><br>
+
+            Nome: <input type="text" name="nome" required><br><br>
+
+            Turma ID: <input type="number" name="turma_id" required><br><br>
+
+            Número: <input type="number" name="numero" required><br><br>
+
+            Observações:<br>
+            <textarea name="observacoes"></textarea><br><br>
+
+            <input class = "botao Botao-Adicionar" type="submit" value="Adicionar Aluno">
+
+        </form>
+        <button class="botao Botao-sair" onclick="window.location.href='../admin_menu.html'"> Sair </button>
+    </body>
+</html>
