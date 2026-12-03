@@ -73,4 +73,4 @@ Todos os utilizadores e dados no ficheiro SQL são fictícios.
 Trabalho de grupo (Grupo 38):
 
 - Bruno Frasco
-- [restantes elementos do grupo, se concordarem em ser identificados]
+- 3 colegas do ISCTE
